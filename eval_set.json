@@ -1,0 +1,1666 @@
+{
+ "dev": [
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|POST /students",
+   "lang": "ko",
+   "question": "v1 명세서에서 '학생 등록' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "POST /students"
+   ],
+   "evidence": [
+    "v1:POST /students"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q002",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|POST /students",
+   "lang": "en",
+   "question": "In the v1 spec, which endpoint (HTTP method and path) provides 'Register a student'?",
+   "keywords": [
+    "POST /students"
+   ],
+   "evidence": [
+    "v1:POST /students"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q003",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|GET /students/{studentId}",
+   "lang": "ko",
+   "question": "v1 명세서에서 '학번으로 학생 조회' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "GET /students/{studentId}"
+   ],
+   "evidence": [
+    "v1:GET /students/{studentId}"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q006",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|GET /students/{studentId}",
+   "lang": "en",
+   "question": "In the v1 spec, which endpoint (HTTP method and path) provides 'Get student by student number'?",
+   "keywords": [
+    "GET /students/{studentId}"
+   ],
+   "evidence": [
+    "v1:GET /students/{studentId}"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q007",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v1|DELETE /enrollments/{enrollmentId}",
+   "lang": "ko",
+   "question": "v1 명세서의 '수강취소' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "enrollmentId"
+   ],
+   "evidence": [
+    "v1:DELETE /enrollments/{enrollmentId}"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q022",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v1|DELETE /enrollments/{enrollmentId}",
+   "lang": "en",
+   "question": "In the v1 spec, list every parameter and request field that is required for 'Drop an enrollment'.",
+   "keywords": [
+    "enrollmentId"
+   ],
+   "evidence": [
+    "v1:DELETE /enrollments/{enrollmentId}"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q023",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|POST /students",
+   "lang": "ko",
+   "question": "v2 명세서에서 '학생 등록' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "POST /students"
+   ],
+   "evidence": [
+    "v2:POST /students"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q036",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|POST /students",
+   "lang": "en",
+   "question": "In the v2 spec, which endpoint (HTTP method and path) provides 'Register a student'?",
+   "keywords": [
+    "POST /students"
+   ],
+   "evidence": [
+    "v2:POST /students"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q037",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|GET /students/{studentId}",
+   "lang": "ko",
+   "question": "v2 명세서의 '학번으로 학생 조회' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "studentId"
+   ],
+   "evidence": [
+    "v2:GET /students/{studentId}"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q042",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|GET /students/{studentId}",
+   "lang": "en",
+   "question": "In the v2 spec, list every parameter and request field that is required for 'Get student by student number'.",
+   "keywords": [
+    "studentId"
+   ],
+   "evidence": [
+    "v2:GET /students/{studentId}"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q043",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|GET /courses",
+   "lang": "ko",
+   "question": "v2 명세서의 '강의 목록 조회' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "semester"
+   ],
+   "evidence": [
+    "v2:GET /courses"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q046",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|GET /courses",
+   "lang": "en",
+   "question": "In the v2 spec, list every parameter and request field that is required for 'List courses'.",
+   "keywords": [
+    "semester"
+   ],
+   "evidence": [
+    "v2:GET /courses"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q047",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|POST /enrollments",
+   "lang": "ko",
+   "question": "v2 명세서에서 '수강신청' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "POST /enrollments"
+   ],
+   "evidence": [
+    "v2:POST /enrollments"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q052",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|POST /enrollments",
+   "lang": "en",
+   "question": "In the v2 spec, which endpoint (HTTP method and path) provides 'Enroll in a course'?",
+   "keywords": [
+    "POST /enrollments"
+   ],
+   "evidence": [
+    "v2:POST /enrollments"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q053",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "diff_change",
+   "group": "diff_change|POST /library/loans",
+   "lang": "ko",
+   "question": "v1에서 v2로 바뀌면서 '도서 대출' API에서 변경된 파라미터나 필드를 모두 알려주세요.",
+   "keywords": [
+    "due_days"
+   ],
+   "evidence": [
+    "v1:POST /library/loans",
+    "v2:POST /library/loans"
+   ],
+   "version": "both",
+   "forbidden": [],
+   "id": "Q078",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "diff_change",
+   "group": "diff_change|POST /library/loans",
+   "lang": "en",
+   "question": "What parameters or fields of 'Borrow a book' changed between v1 and v2? List all of them.",
+   "keywords": [
+    "due_days"
+   ],
+   "evidence": [
+    "v1:POST /library/loans",
+    "v2:POST /library/loans"
+   ],
+   "version": "both",
+   "forbidden": [],
+   "id": "Q079",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "negation",
+   "group": "negation|v2|GET /grades/{studentId}",
+   "lang": "ko",
+   "question": "v2 명세서의 '학생 성적 조회' API에서 필수가 아닌(선택) 파라미터나 필드는 무엇인가요?",
+   "keywords": [
+    "semester"
+   ],
+   "evidence": [
+    "v2:GET /grades/{studentId}"
+   ],
+   "version": "v2",
+   "forbidden": [
+    "studentId"
+   ],
+   "id": "Q090",
+   "negation": true,
+   "length": "short"
+  },
+  {
+   "qtype": "negation",
+   "group": "negation|v2|GET /grades/{studentId}",
+   "lang": "en",
+   "question": "In the v2 spec, which parameters or fields of 'Get grades of a student' are NOT required?",
+   "keywords": [
+    "semester"
+   ],
+   "evidence": [
+    "v2:GET /grades/{studentId}"
+   ],
+   "version": "v2",
+   "forbidden": [
+    "studentId"
+   ],
+   "id": "Q091",
+   "negation": true,
+   "length": "short"
+  }
+ ],
+ "test": [
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|GET /students",
+   "lang": "ko",
+   "question": "v1 명세서에서 '학생 목록 조회' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "GET /students"
+   ],
+   "evidence": [
+    "v1:GET /students"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q000",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|GET /students",
+   "lang": "en",
+   "question": "In the v1 spec, which endpoint (HTTP method and path) provides 'List students'?",
+   "keywords": [
+    "GET /students"
+   ],
+   "evidence": [
+    "v1:GET /students"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q001",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v1|POST /students",
+   "lang": "ko",
+   "question": "v1 명세서의 '학생 등록' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "student_id",
+    "name",
+    "department_id"
+   ],
+   "evidence": [
+    "v1:POST /students"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q004",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v1|POST /students",
+   "lang": "en",
+   "question": "In the v1 spec, list every parameter and request field that is required for 'Register a student'.",
+   "keywords": [
+    "student_id",
+    "name",
+    "department_id"
+   ],
+   "evidence": [
+    "v1:POST /students"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q005",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v1|GET /students/{studentId}",
+   "lang": "ko",
+   "question": "v1 명세서의 '학번으로 학생 조회' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "studentId"
+   ],
+   "evidence": [
+    "v1:GET /students/{studentId}"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q008",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v1|GET /students/{studentId}",
+   "lang": "en",
+   "question": "In the v1 spec, list every parameter and request field that is required for 'Get student by student number'.",
+   "keywords": [
+    "studentId"
+   ],
+   "evidence": [
+    "v1:GET /students/{studentId}"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q009",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|GET /courses",
+   "lang": "ko",
+   "question": "v1 명세서에서 '강의 목록 조회' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "GET /courses"
+   ],
+   "evidence": [
+    "v1:GET /courses"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q010",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|GET /courses",
+   "lang": "en",
+   "question": "In the v1 spec, which endpoint (HTTP method and path) provides 'List courses'?",
+   "keywords": [
+    "GET /courses"
+   ],
+   "evidence": [
+    "v1:GET /courses"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q011",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|GET /courses/{courseId}",
+   "lang": "ko",
+   "question": "v1 명세서에서 '강의 상세 조회' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "GET /courses/{courseId}"
+   ],
+   "evidence": [
+    "v1:GET /courses/{courseId}"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q012",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|GET /courses/{courseId}",
+   "lang": "en",
+   "question": "In the v1 spec, which endpoint (HTTP method and path) provides 'Get course detail'?",
+   "keywords": [
+    "GET /courses/{courseId}"
+   ],
+   "evidence": [
+    "v1:GET /courses/{courseId}"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q013",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v1|GET /courses/{courseId}",
+   "lang": "ko",
+   "question": "v1 명세서의 '강의 상세 조회' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "courseId"
+   ],
+   "evidence": [
+    "v1:GET /courses/{courseId}"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q014",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v1|GET /courses/{courseId}",
+   "lang": "en",
+   "question": "In the v1 spec, list every parameter and request field that is required for 'Get course detail'.",
+   "keywords": [
+    "courseId"
+   ],
+   "evidence": [
+    "v1:GET /courses/{courseId}"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q015",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|POST /enrollments",
+   "lang": "ko",
+   "question": "v1 명세서에서 '수강신청' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "POST /enrollments"
+   ],
+   "evidence": [
+    "v1:POST /enrollments"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q016",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|POST /enrollments",
+   "lang": "en",
+   "question": "In the v1 spec, which endpoint (HTTP method and path) provides 'Enroll in a course'?",
+   "keywords": [
+    "POST /enrollments"
+   ],
+   "evidence": [
+    "v1:POST /enrollments"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q017",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v1|POST /enrollments",
+   "lang": "ko",
+   "question": "v1 명세서의 '수강신청' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "student_id",
+    "course_id"
+   ],
+   "evidence": [
+    "v1:POST /enrollments"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q018",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v1|POST /enrollments",
+   "lang": "en",
+   "question": "In the v1 spec, list every parameter and request field that is required for 'Enroll in a course'.",
+   "keywords": [
+    "student_id",
+    "course_id"
+   ],
+   "evidence": [
+    "v1:POST /enrollments"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q019",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|DELETE /enrollments/{enrollmentId}",
+   "lang": "ko",
+   "question": "v1 명세서에서 '수강취소' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "DELETE /enrollments/{enrollmentId}"
+   ],
+   "evidence": [
+    "v1:DELETE /enrollments/{enrollmentId}"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q020",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|DELETE /enrollments/{enrollmentId}",
+   "lang": "en",
+   "question": "In the v1 spec, which endpoint (HTTP method and path) provides 'Drop an enrollment'?",
+   "keywords": [
+    "DELETE /enrollments/{enrollmentId}"
+   ],
+   "evidence": [
+    "v1:DELETE /enrollments/{enrollmentId}"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q021",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|GET /library/books",
+   "lang": "ko",
+   "question": "v1 명세서에서 '도서관 도서 검색' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "GET /library/books"
+   ],
+   "evidence": [
+    "v1:GET /library/books"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q024",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|GET /library/books",
+   "lang": "en",
+   "question": "In the v1 spec, which endpoint (HTTP method and path) provides 'Search library books'?",
+   "keywords": [
+    "GET /library/books"
+   ],
+   "evidence": [
+    "v1:GET /library/books"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q025",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v1|GET /library/books",
+   "lang": "ko",
+   "question": "v1 명세서의 '도서관 도서 검색' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "keyword"
+   ],
+   "evidence": [
+    "v1:GET /library/books"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q026",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v1|GET /library/books",
+   "lang": "en",
+   "question": "In the v1 spec, list every parameter and request field that is required for 'Search library books'.",
+   "keywords": [
+    "keyword"
+   ],
+   "evidence": [
+    "v1:GET /library/books"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q027",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|POST /library/loans",
+   "lang": "ko",
+   "question": "v1 명세서에서 '도서 대출' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "POST /library/loans"
+   ],
+   "evidence": [
+    "v1:POST /library/loans"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q028",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v1|POST /library/loans",
+   "lang": "en",
+   "question": "In the v1 spec, which endpoint (HTTP method and path) provides 'Borrow a book'?",
+   "keywords": [
+    "POST /library/loans"
+   ],
+   "evidence": [
+    "v1:POST /library/loans"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q029",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v1|POST /library/loans",
+   "lang": "ko",
+   "question": "v1 명세서의 '도서 대출' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "student_id",
+    "book_id"
+   ],
+   "evidence": [
+    "v1:POST /library/loans"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q030",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v1|POST /library/loans",
+   "lang": "en",
+   "question": "In the v1 spec, list every parameter and request field that is required for 'Borrow a book'.",
+   "keywords": [
+    "student_id",
+    "book_id"
+   ],
+   "evidence": [
+    "v1:POST /library/loans"
+   ],
+   "version": "v1",
+   "forbidden": [],
+   "id": "Q031",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|GET /students",
+   "lang": "ko",
+   "question": "v2 명세서에서 '학생 목록 조회' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "GET /students"
+   ],
+   "evidence": [
+    "v2:GET /students"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q032",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|GET /students",
+   "lang": "en",
+   "question": "In the v2 spec, which endpoint (HTTP method and path) provides 'List students'?",
+   "keywords": [
+    "GET /students"
+   ],
+   "evidence": [
+    "v2:GET /students"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q033",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|GET /students",
+   "lang": "ko",
+   "question": "v2 명세서의 '학생 목록 조회' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "page"
+   ],
+   "evidence": [
+    "v2:GET /students"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q034",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|GET /students",
+   "lang": "en",
+   "question": "In the v2 spec, list every parameter and request field that is required for 'List students'.",
+   "keywords": [
+    "page"
+   ],
+   "evidence": [
+    "v2:GET /students"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q035",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|POST /students",
+   "lang": "ko",
+   "question": "v2 명세서의 '학생 등록' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "student_id",
+    "name",
+    "department_id",
+    "email"
+   ],
+   "evidence": [
+    "v2:POST /students"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q038",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|POST /students",
+   "lang": "en",
+   "question": "In the v2 spec, list every parameter and request field that is required for 'Register a student'.",
+   "keywords": [
+    "student_id",
+    "name",
+    "department_id",
+    "email"
+   ],
+   "evidence": [
+    "v2:POST /students"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q039",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|GET /students/{studentId}",
+   "lang": "ko",
+   "question": "v2 명세서에서 '학번으로 학생 조회' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "GET /students/{studentId}"
+   ],
+   "evidence": [
+    "v2:GET /students/{studentId}"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q040",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|GET /students/{studentId}",
+   "lang": "en",
+   "question": "In the v2 spec, which endpoint (HTTP method and path) provides 'Get student by student number'?",
+   "keywords": [
+    "GET /students/{studentId}"
+   ],
+   "evidence": [
+    "v2:GET /students/{studentId}"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q041",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|GET /courses",
+   "lang": "ko",
+   "question": "v2 명세서에서 '강의 목록 조회' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "GET /courses"
+   ],
+   "evidence": [
+    "v2:GET /courses"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q044",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|GET /courses",
+   "lang": "en",
+   "question": "In the v2 spec, which endpoint (HTTP method and path) provides 'List courses'?",
+   "keywords": [
+    "GET /courses"
+   ],
+   "evidence": [
+    "v2:GET /courses"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q045",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|GET /courses/{courseId}",
+   "lang": "ko",
+   "question": "v2 명세서에서 '강의 상세 조회' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "GET /courses/{courseId}"
+   ],
+   "evidence": [
+    "v2:GET /courses/{courseId}"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q048",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|GET /courses/{courseId}",
+   "lang": "en",
+   "question": "In the v2 spec, which endpoint (HTTP method and path) provides 'Get course detail'?",
+   "keywords": [
+    "GET /courses/{courseId}"
+   ],
+   "evidence": [
+    "v2:GET /courses/{courseId}"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q049",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|GET /courses/{courseId}",
+   "lang": "ko",
+   "question": "v2 명세서의 '강의 상세 조회' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "courseId"
+   ],
+   "evidence": [
+    "v2:GET /courses/{courseId}"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q050",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|GET /courses/{courseId}",
+   "lang": "en",
+   "question": "In the v2 spec, list every parameter and request field that is required for 'Get course detail'.",
+   "keywords": [
+    "courseId"
+   ],
+   "evidence": [
+    "v2:GET /courses/{courseId}"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q051",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|POST /enrollments",
+   "lang": "ko",
+   "question": "v2 명세서의 '수강신청' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "student_id",
+    "course_id"
+   ],
+   "evidence": [
+    "v2:POST /enrollments"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q054",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|POST /enrollments",
+   "lang": "en",
+   "question": "In the v2 spec, list every parameter and request field that is required for 'Enroll in a course'.",
+   "keywords": [
+    "student_id",
+    "course_id"
+   ],
+   "evidence": [
+    "v2:POST /enrollments"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q055",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|POST /enrollments/{enrollmentId}/cancel",
+   "lang": "ko",
+   "question": "v2 명세서에서 '수강취소' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "POST /enrollments/{enrollmentId}/cancel"
+   ],
+   "evidence": [
+    "v2:POST /enrollments/{enrollmentId}/cancel"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q056",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|POST /enrollments/{enrollmentId}/cancel",
+   "lang": "en",
+   "question": "In the v2 spec, which endpoint (HTTP method and path) provides 'Cancel an enrollment'?",
+   "keywords": [
+    "POST /enrollments/{enrollmentId}/cancel"
+   ],
+   "evidence": [
+    "v2:POST /enrollments/{enrollmentId}/cancel"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q057",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|POST /enrollments/{enrollmentId}/cancel",
+   "lang": "ko",
+   "question": "v2 명세서의 '수강취소' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "enrollmentId"
+   ],
+   "evidence": [
+    "v2:POST /enrollments/{enrollmentId}/cancel"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q058",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|POST /enrollments/{enrollmentId}/cancel",
+   "lang": "en",
+   "question": "In the v2 spec, list every parameter and request field that is required for 'Cancel an enrollment'.",
+   "keywords": [
+    "enrollmentId"
+   ],
+   "evidence": [
+    "v2:POST /enrollments/{enrollmentId}/cancel"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q059",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|GET /grades/{studentId}",
+   "lang": "ko",
+   "question": "v2 명세서에서 '학생 성적 조회' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "GET /grades/{studentId}"
+   ],
+   "evidence": [
+    "v2:GET /grades/{studentId}"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q060",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|GET /grades/{studentId}",
+   "lang": "en",
+   "question": "In the v2 spec, which endpoint (HTTP method and path) provides 'Get grades of a student'?",
+   "keywords": [
+    "GET /grades/{studentId}"
+   ],
+   "evidence": [
+    "v2:GET /grades/{studentId}"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q061",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|GET /grades/{studentId}",
+   "lang": "ko",
+   "question": "v2 명세서의 '학생 성적 조회' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "studentId"
+   ],
+   "evidence": [
+    "v2:GET /grades/{studentId}"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q062",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|GET /grades/{studentId}",
+   "lang": "en",
+   "question": "In the v2 spec, list every parameter and request field that is required for 'Get grades of a student'.",
+   "keywords": [
+    "studentId"
+   ],
+   "evidence": [
+    "v2:GET /grades/{studentId}"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q063",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|GET /library/books",
+   "lang": "ko",
+   "question": "v2 명세서에서 '도서관 도서 검색' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "GET /library/books"
+   ],
+   "evidence": [
+    "v2:GET /library/books"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q064",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|GET /library/books",
+   "lang": "en",
+   "question": "In the v2 spec, which endpoint (HTTP method and path) provides 'Search library books'?",
+   "keywords": [
+    "GET /library/books"
+   ],
+   "evidence": [
+    "v2:GET /library/books"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q065",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|GET /library/books",
+   "lang": "ko",
+   "question": "v2 명세서의 '도서관 도서 검색' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "keyword"
+   ],
+   "evidence": [
+    "v2:GET /library/books"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q066",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|GET /library/books",
+   "lang": "en",
+   "question": "In the v2 spec, list every parameter and request field that is required for 'Search library books'.",
+   "keywords": [
+    "keyword"
+   ],
+   "evidence": [
+    "v2:GET /library/books"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q067",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|POST /library/loans",
+   "lang": "ko",
+   "question": "v2 명세서에서 '도서 대출' 기능을 제공하는 엔드포인트의 메서드와 경로는 무엇인가요?",
+   "keywords": [
+    "POST /library/loans"
+   ],
+   "evidence": [
+    "v2:POST /library/loans"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q068",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "lookup",
+   "group": "lookup|v2|POST /library/loans",
+   "lang": "en",
+   "question": "In the v2 spec, which endpoint (HTTP method and path) provides 'Borrow a book'?",
+   "keywords": [
+    "POST /library/loans"
+   ],
+   "evidence": [
+    "v2:POST /library/loans"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q069",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|POST /library/loans",
+   "lang": "ko",
+   "question": "v2 명세서의 '도서 대출' API를 호출할 때 필수로 보내야 하는 파라미터와 요청 필드를 모두 알려주세요.",
+   "keywords": [
+    "student_id",
+    "book_id"
+   ],
+   "evidence": [
+    "v2:POST /library/loans"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q070",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "required",
+   "group": "required|v2|POST /library/loans",
+   "lang": "en",
+   "question": "In the v2 spec, list every parameter and request field that is required for 'Borrow a book'.",
+   "keywords": [
+    "student_id",
+    "book_id"
+   ],
+   "evidence": [
+    "v2:POST /library/loans"
+   ],
+   "version": "v2",
+   "forbidden": [],
+   "id": "Q071",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "diff_change",
+   "group": "diff_change|GET /courses",
+   "lang": "ko",
+   "question": "v1에서 v2로 바뀌면서 '강의 목록 조회' API에서 변경된 파라미터나 필드를 모두 알려주세요.",
+   "keywords": [
+    "campus",
+    "semester"
+   ],
+   "evidence": [
+    "v1:GET /courses",
+    "v2:GET /courses"
+   ],
+   "version": "both",
+   "forbidden": [],
+   "id": "Q072",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "diff_change",
+   "group": "diff_change|GET /courses",
+   "lang": "en",
+   "question": "What parameters or fields of 'List courses' changed between v1 and v2? List all of them.",
+   "keywords": [
+    "campus",
+    "semester"
+   ],
+   "evidence": [
+    "v1:GET /courses",
+    "v2:GET /courses"
+   ],
+   "version": "both",
+   "forbidden": [],
+   "id": "Q073",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "diff_change",
+   "group": "diff_change|GET /students",
+   "lang": "ko",
+   "question": "v1에서 v2로 바뀌면서 '학생 목록 조회' API에서 변경된 파라미터나 필드를 모두 알려주세요.",
+   "keywords": [
+    "size",
+    "limit",
+    "page"
+   ],
+   "evidence": [
+    "v1:GET /students",
+    "v2:GET /students"
+   ],
+   "version": "both",
+   "forbidden": [],
+   "id": "Q074",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "diff_change",
+   "group": "diff_change|GET /students",
+   "lang": "en",
+   "question": "What parameters or fields of 'List students' changed between v1 and v2? List all of them.",
+   "keywords": [
+    "size",
+    "limit",
+    "page"
+   ],
+   "evidence": [
+    "v1:GET /students",
+    "v2:GET /students"
+   ],
+   "version": "both",
+   "forbidden": [],
+   "id": "Q075",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "diff_change",
+   "group": "diff_change|GET /students/{studentId}",
+   "lang": "ko",
+   "question": "v1에서 v2로 바뀌면서 '학번으로 학생 조회' API에서 변경된 파라미터나 필드를 모두 알려주세요.",
+   "keywords": [
+    "studentId"
+   ],
+   "evidence": [
+    "v1:GET /students/{studentId}",
+    "v2:GET /students/{studentId}"
+   ],
+   "version": "both",
+   "forbidden": [],
+   "id": "Q076",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "diff_change",
+   "group": "diff_change|GET /students/{studentId}",
+   "lang": "en",
+   "question": "What parameters or fields of 'Get student by student number' changed between v1 and v2? List all of them.",
+   "keywords": [
+    "studentId"
+   ],
+   "evidence": [
+    "v1:GET /students/{studentId}",
+    "v2:GET /students/{studentId}"
+   ],
+   "version": "both",
+   "forbidden": [],
+   "id": "Q077",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "diff_change",
+   "group": "diff_change|POST /students",
+   "lang": "ko",
+   "question": "v1에서 v2로 바뀌면서 '학생 등록' API에서 변경된 파라미터나 필드를 모두 알려주세요.",
+   "keywords": [
+    "email",
+    "409"
+   ],
+   "evidence": [
+    "v1:POST /students",
+    "v2:POST /students"
+   ],
+   "version": "both",
+   "forbidden": [],
+   "id": "Q080",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "diff_change",
+   "group": "diff_change|POST /students",
+   "lang": "en",
+   "question": "What parameters or fields of 'Register a student' changed between v1 and v2? List all of them.",
+   "keywords": [
+    "email",
+    "409"
+   ],
+   "evidence": [
+    "v1:POST /students",
+    "v2:POST /students"
+   ],
+   "version": "both",
+   "forbidden": [],
+   "id": "Q081",
+   "negation": false,
+   "length": "long"
+  },
+  {
+   "qtype": "diff_global",
+   "group": "global|removed",
+   "lang": "ko",
+   "question": "v1에는 있었지만 v2에서 삭제된 엔드포인트는 무엇인가요?",
+   "keywords": [
+    "DELETE /enrollments/{enrollmentId}"
+   ],
+   "evidence": [
+    "v1:DELETE /enrollments/{enrollmentId}"
+   ],
+   "version": "both",
+   "forbidden": [],
+   "id": "Q082",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "diff_global",
+   "group": "global|removed",
+   "lang": "en",
+   "question": "Which endpoint exists in v1 but was removed in v2?",
+   "keywords": [
+    "DELETE /enrollments/{enrollmentId}"
+   ],
+   "evidence": [
+    "v1:DELETE /enrollments/{enrollmentId}"
+   ],
+   "version": "both",
+   "forbidden": [],
+   "id": "Q083",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "diff_global",
+   "group": "global|added",
+   "lang": "ko",
+   "question": "v2에서 새로 추가된 엔드포인트를 모두 알려주세요.",
+   "keywords": [
+    "GET /grades/{studentId}",
+    "POST /enrollments/{enrollmentId}/cancel"
+   ],
+   "evidence": [
+    "v2:GET /grades/{studentId}",
+    "v2:POST /enrollments/{enrollmentId}/cancel"
+   ],
+   "version": "both",
+   "forbidden": [],
+   "id": "Q084",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "diff_global",
+   "group": "global|added",
+   "lang": "en",
+   "question": "List all endpoints newly added in v2.",
+   "keywords": [
+    "GET /grades/{studentId}",
+    "POST /enrollments/{enrollmentId}/cancel"
+   ],
+   "evidence": [
+    "v2:GET /grades/{studentId}",
+    "v2:POST /enrollments/{enrollmentId}/cancel"
+   ],
+   "version": "both",
+   "forbidden": [],
+   "id": "Q085",
+   "negation": false,
+   "length": "short"
+  },
+  {
+   "qtype": "negation",
+   "group": "negation|v2|GET /students",
+   "lang": "ko",
+   "question": "v2 명세서의 '학생 목록 조회' API에서 필수가 아닌(선택) 파라미터나 필드는 무엇인가요?",
+   "keywords": [
+    "size",
+    "department"
+   ],
+   "evidence": [
+    "v2:GET /students"
+   ],
+   "version": "v2",
+   "forbidden": [
+    "page"
+   ],
+   "id": "Q086",
+   "negation": true,
+   "length": "short"
+  },
+  {
+   "qtype": "negation",
+   "group": "negation|v2|GET /students",
+   "lang": "en",
+   "question": "In the v2 spec, which parameters or fields of 'List students' are NOT required?",
+   "keywords": [
+    "size",
+    "department"
+   ],
+   "evidence": [
+    "v2:GET /students"
+   ],
+   "version": "v2",
+   "forbidden": [
+    "page"
+   ],
+   "id": "Q087",
+   "negation": true,
+   "length": "short"
+  },
+  {
+   "qtype": "negation",
+   "group": "negation|v2|GET /courses",
+   "lang": "ko",
+   "question": "v2 명세서의 '강의 목록 조회' API에서 필수가 아닌(선택) 파라미터나 필드는 무엇인가요?",
+   "keywords": [
+    "department",
+    "campus"
+   ],
+   "evidence": [
+    "v2:GET /courses"
+   ],
+   "version": "v2",
+   "forbidden": [
+    "semester"
+   ],
+   "id": "Q088",
+   "negation": true,
+   "length": "short"
+  },
+  {
+   "qtype": "negation",
+   "group": "negation|v2|GET /courses",
+   "lang": "en",
+   "question": "In the v2 spec, which parameters or fields of 'List courses' are NOT required?",
+   "keywords": [
+    "department",
+    "campus"
+   ],
+   "evidence": [
+    "v2:GET /courses"
+   ],
+   "version": "v2",
+   "forbidden": [
+    "semester"
+   ],
+   "id": "Q089",
+   "negation": true,
+   "length": "short"
+  },
+  {
+   "qtype": "negation",
+   "group": "negation|v2|POST /library/loans",
+   "lang": "ko",
+   "question": "v2 명세서의 '도서 대출' API에서 필수가 아닌(선택) 파라미터나 필드는 무엇인가요?",
+   "keywords": [
+    "due_days"
+   ],
+   "evidence": [
+    "v2:POST /library/loans"
+   ],
+   "version": "v2",
+   "forbidden": [
+    "student_id",
+    "book_id"
+   ],
+   "id": "Q092",
+   "negation": true,
+   "length": "short"
+  },
+  {
+   "qtype": "negation",
+   "group": "negation|v2|POST /library/loans",
+   "lang": "en",
+   "question": "In the v2 spec, which parameters or fields of 'Borrow a book' are NOT required?",
+   "keywords": [
+    "due_days"
+   ],
+   "evidence": [
+    "v2:POST /library/loans"
+   ],
+   "version": "v2",
+   "forbidden": [
+    "student_id",
+    "book_id"
+   ],
+   "id": "Q093",
+   "negation": true,
+   "length": "short"
+  }
+ ]
+}
